@@ -1,0 +1,113 @@
+baseURL: "https://qwest1204.github.io/"
+title: 101 интернет!
+theme: PaperMod
+
+enableInlineShortcodes: true
+enableRobotsTXT: true
+pagination:
+  pagerSize: 20
+
+taxonomies:
+    tag: tags
+
+menu:
+    main:
+        #- name: Books
+        #  url: books/
+        #  weight: 5
+        - name: Соревнования
+          url: challenges/
+          weight: 2
+        - name: Проекты
+          url: projects/
+          weight: 1
+        #- name: Courses
+        #  url: courses/
+        #  weight: 3
+        #- name: Data
+        #  url: data/
+        #  weight: 4
+        #- name: Blog
+        #  url: https://en.wikipedia.org/wiki/Moritz-Maria_von_Igelfeld_(character)
+        #  weight: 6
+
+params:
+    description: "Карпатый гений"
+    author: 101 интернет!
+    # googleAnalyticsID: "G-XXXXX"
+    DateFormat: "January 2025"
+    defaultTheme: light
+    hideFooter: True
+    disableThemeToggle: false
+    ShowShareButtons: false
+    ShowReadingTime: false
+    disableSpecial1stPost: true
+    disableAnchoredHeadings: true
+    ShowPostNavLinks: false
+    ShowBreadCrumbs: false
+    ShowCodeCopyButtons: true
+    ShowAllPagesInArchive: false
+    MainSections: ["books","courses","challenges","data"]
+    ShowToc: false
+    disableScrollToTop: true
+    TocOpen: true
+    ShowWordCount: false
+    UseHugoToc: true
+    comments: false
+    math: true
+    profileMode:
+          enabled: true
+          title: Бесславный ml'щик, Огородников Даниил
+          subtitle: "Привет, мне 16, учусь в 10-м классе и живу на данных. За последние пару лет успел взять 6-е место на хакатоне Dodo Pizza (угадывал, кто активирует промокод), вместе с командой выиграть смену «Большие вызовы» в Сириусе — мы запустили nedvizhka.tech, сервис оценки квартир, который до сих пор живёт и нравится Газпромбанку (ошибка 6,8 %), прошёл отбор в олимпиаду DANO и сейчас с командой рублюсь на НТО в треке рекомендательных систем — учим модельку понимать, какие книги человек реально дочитает, а какие просто добавит в «хочу прочесть» и забудет. В 2027 иду на БВИ в ВШЭ/МФТИ/ИТМО, а пока ищу новые соревнования и проекты — если есть что-то интересное, зови, с радостью впишусь! 🚀"
+          imageUrl: "picture.jpeg"
+          imageWidth: 160
+          imageHeight: 160
+          buttons:
+            - name: Соревнования
+              url: challenges/
+            - name: Проекты
+              url: projects/
+            #- name: Data
+            #  url: data/
+            #- name: Books
+            #  url: books/
+            #- name: Courses
+            #  url: courses/
+            - name: Теги
+              url: tags/
+            #- name: Archive
+            #  url: archive/
+
+    socialIcons:
+        - name: CV
+          url: cv.pdf
+        - name: Email
+          url: mailto:production@notus-arch.ru
+        - name: GitHub
+          url: https://github.com/Qwest1204
+        #- name: YouTube
+        #  url: https://www.youtube.com/@pmichaillat
+        - name: Twitter
+          url: https://t.me/Mr128BITs
+
+    assets:
+        disableScrollBarStyle: true
+    cover:
+        hiddenInList: false
+        hiddenInSingle: true
+    label:
+      text: "101 интернет!"
+      icon: favicon.ico
+      iconHeight: 18
+
+markup:
+    goldmark:
+        renderer:
+            unsafe: true
+    highlight:
+        guessSyntax: true
+        style: autumn 
+    tableOfContents:
+        endLevel: 2
+        ordered: false
+        startLevel: 2
